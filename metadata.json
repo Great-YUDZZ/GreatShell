@@ -1,0 +1,13 @@
+{
+  "uuid": "greatshell@greatyudzz",
+  "name": "GreatShell",
+  "description": "Satu ekstensi GNOME Shell dengan satu pusat kendali. Semua fitur tampilan dan produktivitas adalah modul di dalamnya, bukan ekstensi terpisah.",
+  "shell-version": [
+    "48"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.greatshell",
+  "session-modes": [
+    "user"
+  ]
+}

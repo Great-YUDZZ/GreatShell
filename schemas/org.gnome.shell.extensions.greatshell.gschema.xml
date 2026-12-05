@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema path="/org/gnome/shell/extensions/greatshell/"
+          id="org.gnome.shell.extensions.greatshell">
+
+    <!-- Sakelar utama: mematikan semua modul sekaligus. -->
+    <key name="modules-enabled" type="b">
+      <default>true</default>
+      <summary>Modul aktif</summary>
+      <description>Sakelar utama. Saat false, semua modul dilepas tanpa menghapus pilihan tiap modul.</description>
+    </key>
+
+    <!-- Ditulis oleh extension, dibaca oleh pusat kendali untuk menampilkan status error. -->
+    <key name="failed-modules" type="as">
+      <default>@as []</default>
+      <summary>Modul yang gagal</summary>
+      <description>Daftar id modul yang enable()-nya melempar error pada sesi berjalan.</description>
+    </key>
+
+    <!-- greatshell: modul contoh yang sehat -->
+    <key name="dummy-enabled" type="b">
+      <default>true</default>
+      <summary>Contoh: label panel</summary>
+      <description>Memasang label kecil di panel atas untuk membuktikan siklus hidup modul.</description>
+    </key>
+
+    <key name="dummy-show-label" type="b">
+      <default>true</default>
+      <summary>Tampilkan teks</summary>
+      <description>Saat false, indikator tetap ada tetapi hanya menampilkan ikon titik.</description>
+    </key>
+
+    <key name="dummy-padding" type="i">
+      <default>0</default>
+      <summary>Padding (px)</summary>
+      <description>Ruang horizontal di dalam indikator, 0 sampai 24 piksel.</description>
+    </key>
+
+    <!-- greatshell: modul yang sengaja gagal, untuk menguji isolasi error -->
+    <key name="failing-enabled" type="b">
+      <default>true</default>
+      <summary>Contoh: modul rusak</summary>
+      <description>Sengaja melempar error saat diaktifkan. Ada untuk menguji bahwa satu modul gagal tidak menghentikan modul lain.</description>
+    </key>
+
+  </schema>
+</schemalist>

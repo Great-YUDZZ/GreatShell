@@ -1,0 +1,14 @@
+{
+  "name": "greatshell",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Satu ekstensi GNOME Shell dengan satu pusat kendali.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@girs/gnome-shell": "48.0.4",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,14 @@
+# Hasil build dan dependensi
+node_modules/
+build/
+*.zip
+
+# Artefak lokal
+.probe/
+Internal/
+schemas/gschemas.compiled
+
+# Sistem
+*~
+*.swp
+.DS_Store

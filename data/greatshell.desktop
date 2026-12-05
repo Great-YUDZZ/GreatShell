@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=GreatShell
+GenericName=Preferensi Ekstensi
+Comment=Pusat kendali modul GreatShell
+Exec=gnome-extensions prefs greatshell@greatyudzz
+Icon=greatshell
+Categories=GNOME;GTK;Settings;DesktopSettings;X-GNOME-Settings-Panel;
+Keywords=shell;extension;dock;panel;
+Terminal=false
+NoDisplay=false
