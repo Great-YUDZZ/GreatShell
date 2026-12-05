@@ -10,10 +10,10 @@ PREFIX  := $(HOME)/.local
 # node_modules/.bin tidak terbentuk, jadi kita tidak mengandalkannya.
 TSC := node node_modules/typescript/bin/tsc
 
-.PHONY: deps build test install enable disable prefs logs uninstall zip clean help
+.PHONY: deps build test install preview enable disable prefs logs uninstall zip clean help
 
 help:
-	@echo "targets: deps build test install enable disable prefs logs uninstall zip clean"
+	@echo "targets: deps build test preview install enable disable prefs logs uninstall zip clean"
 
 ## Pasang toolchain. --no-bin-links supaya tidak gagal di exFAT.
 deps: node_modules/.stamp
@@ -38,6 +38,10 @@ test: build
 		gjs -m tests/registry.test.mjs
 	GS_BUILT=$(CURDIR)/build WAYLAND_DISPLAY=$${WAYLAND_DISPLAY:-wayland-0} \
 		gjs -m tests/prefs.test.mjs
+
+## Buka pusat kendali langsung (tanpa perlu ekstensi terdaftar di Shell).
+preview: build
+	gjs -m build/preview.js
 
 ## Salin build/ ke folder ekstensi user; pasang .desktop dan ikon.
 install: build
